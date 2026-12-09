@@ -6,7 +6,7 @@ const app = express();
 app.use(express.json({ limit: '15mb' }));
 
 // --- በሁለቱ ነጠላ ጥቅሶች ('') መሃል ቶከንህን እና አይዲህን አስገባ ---
-const TG_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "8979276991:AAGgnGQAbC5P6Ak7rGJySvR2yszq5T7wch8";
+const TG_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "8979276991:AAG6sWYFHFAB_rwbEdeLrIq5763msyfknnE";
 const ADMIN_ID = process.env.ADMIN_CHAT_ID || "5242780887";
 
 // የድሮ የቴሌግራም ግንኙነትን (Webhook) በራሱ የሚያጸዳ ኮድ
