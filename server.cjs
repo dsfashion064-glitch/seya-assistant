@@ -650,13 +650,13 @@ app.get('/u/usmi', (req, res) => {
       padding: 20px 14px 50px;
     }
     .wrap { width: 100%; max-width: 500px; display: flex; flex-direction: column; gap: 16px; }
-    .card {
+    .card{
       background: #121726;
       border: 1px solid #2b3554;
       border-radius: 22px;
       padding: 22px 18px;
       box-shadow: 0 16px 40px rgba(0,0,0,0.5);
-    }
+    ;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,0.22);margin-bottom:14px;}
     .hero-top { text-align: center; }
     .logo-badge {
       width: 76px;
