@@ -656,7 +656,7 @@ app.get('/u/usmi', (req, res) => {
       border-radius: 22px;
       padding: 22px 18px;
       box-shadow: 0 16px 40px rgba(0,0,0,0.5);
-    ;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,0.22);margin-bottom:14px;}
+    ;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,0.22);margin-bottom:14px;;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,0.22);margin-bottom:14px;}
     .hero-top { text-align: center; }
     .logo-badge {
       width: 76px;
