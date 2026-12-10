@@ -930,7 +930,12 @@ app.post('/api/chat', async (req, res) => {
   } catch (e) {
     console.error(e.message);
     const busy = e.status === 429 || e.status === 503;
-    res.status(500).json({ error: busy ? 'አገልግሎቱ ለጊዜው ተጨናንቋል። ትንሽ ቆይተው ይሞክሩ።' : 'ለጊዜው አልተሳካም። እንደገና ይሞክሩ።' });
+    const detail = e && e.message ? String(e.message).slice(0, 140) : 'ያልታወቀ ስህተት';
+    res.status(500).json({
+      error: busy
+        ? 'አገልግሎቱ ለጊዜው ተጨናንቋል። ትንሽ ቆይተው ይሞክሩ።'
+        : 'ስህተት አጋጥሟል፡ ' + detail
+    });
   }
 });
 
